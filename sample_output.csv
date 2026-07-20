@@ -1,0 +1,30 @@
+ID,Category,City,Business Name,Website,Email,Phone,Rating,Outreach Status,Subject Draft,Email Body
+1,Dentist,Austin,Austin Premium Dentist,https://austinpremiumdentist.example.com,info@austinpremiumdentist.example.com,+1 (512) 555-0192,4.8,queued,Automate bookings and reservations for Austin Premium Dentist,"Hi there,
+
+My name is Alex, and I help local businesses grow their customer base.
+
+I had a look at your website and noticed customers might have to call you manually to book appointments. Many modern customers prefer booking online directly without calling.
+
+We specialize in setting up online booking portals. This can help increase booking rates by up to 35%.
+
+Would you be open to a quick 5-minute call next Tuesday at 2 PM to see if this is a fit for you?
+
+Best regards,
+
+Alex | Growth Consultant"
+2,Dentist,Austin,Elite Dentist Services,https://elitedentist.example.com,contact@elitedentist.example.com,+1 (512) 555-0248,4.5,queued,Partnership opportunity: Elite Dentist Services x Web design,"Hi there,
+
+My name is Alex, and I help local businesses grow their customer base.
+
+I read through your homepage and was impressed by Elite Dentist Services's local reputation. However, it looks like there's room to optimize your online outreach.
+
+Specifically, we can help implement our solution: 'We build fast, responsive mobile-friendly websites.'.
+
+Would you be open to a quick 5-minute call next Tuesday at 2 PM to see if this is a fit for you?
+
+Best regards,
+
+Alex | Growth Consultant"
+3,Dentist,Austin,Traditional Dentist Co.,N/A,N/A,+1 (512) 555-0482,4.1,no_email_found,N/A,N/A
+4,Dentist,Austin,Budget Dentist Hub,https://budgetdentist.example.com,sales@budgetdentist.example.com,+1 (512) 555-0371,3.2,skipped_low_rating,N/A,N/A
+5,Dentist,Austin,NextGen Dentist Solutions,https://nextgendentist.example.com,N/A,+1 (512) 555-0555,4.7,no_email_found,N/A,N/A
